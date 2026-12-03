@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>庙会歌舞走秀_庙会民俗演出_庙会巡游走秀节目</title>
+<meta name="description" content="庙会歌舞走秀汇集各地庙会民俗歌舞、巡游走秀与舞台演出条目，含节目单、节目看点、演出时间与观演路线，适合民俗爱好者与庙会游客查阅。">
+<meta name="keywords" content="民俗歌舞演出,庙会巡游走秀,社火表演节目,庙会舞台演出,民俗服饰走秀">
+<style>
+:root{
+  --red:#b3261e;
+  --red-deep:#7d1a17;
+  --gold:#c8912f;
+  --gold-soft:#f4e3bf;
+  --ink:#2a2320;
+  --ink-soft:#5c524d;
+  --paper:#fbf6ee;
+  --paper-2:#f5ece0;
+  --panel:#ffffff;
+  --line:#e6d8c6;
+  --line-strong:#d3bfa5;
+  --shadow:0 2px 10px rgba(80,50,20,.07);
+  --shadow-lg:0 8px 28px rgba(80,50,20,.12);
+  --radius:10px;
+  --radius-lg:16px;
+  --ann-h:38px;
+  --head-h:64px;
+  --max:1320px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ann-h) + var(--head-h) + 12px)}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.35}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+
+/* ===== 吸顶公告条 ===== */
+.annbar{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);display:flex;align-items:center;
+  background:linear-gradient(90deg,var(--red-deep),var(--red) 60%,#a0322a);
+  color:#fdf3e2;font-size:13px;
+  overflow:hidden;
+}
+.annbar .ann-inner{max-width:var(--max);margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:12px;width:100%}
+.ann-tag{background:var(--gold);color:#3b2109;font-weight:700;font-size:11px;padding:1px 8px;border-radius:999px;letter-spacing:.06em;flex:none}
+.ann-track{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.ann-link{flex:none;color:#ffe9b8;border-bottom:1px dashed rgba(255,233,184,.6);font-size:12px}
+.ann-link:hover{color:#fff}
+
+/* ===== 页头 ===== */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(251,246,238,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(120,80,30,.04);
+}
+.head-inner{max-width:var(--max);margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:36px;height:36px;flex:none}
+.brand-text{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.06em;color:var(--red-deep)}
+.brand-sub{display:block;font-family:var(--font);font-size:10px;letter-spacing:.28em;color:var(--ink-soft);font-weight:400;margin-top:-2px}
+.nav{display:flex;gap:4px;flex:1;min-width:0;overflow:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  flex:none;font-size:14px;color:var(--ink-soft);padding:6px 11px;border-radius:8px;white-space:nowrap;transition:.18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--gold-soft);color:var(--red-deep);outline:none}
+.head-actions{display:flex;gap:8px;align-items:center;flex:none}
+.search-wrap{position:relative}
+.search-input{
+  width:170px;padding:7px 12px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;
+  font-size:13px;color:var(--ink);transition:.2s;
+}
+.search-input:focus{outline:2px solid rgba(179,38,30,.35);outline-offset:1px;width:200px;border-color:var(--red)}
+.btn-primary{
+  background:var(--red);color:#fff;border:none;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:600;
+  cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.btn-primary:hover{background:var(--red-deep)}
+.btn-ghost{
+  background:transparent;border:1px solid var(--line-strong);color:var(--ink-soft);
+  border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--red);color:var(--red)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 380px at 78% -12%,rgba(200,145,47,.20),transparent 66%),
+    linear-gradient(160deg,#8e1f1a 0%,#a92c22 42%,#c0472f 100%);
+  color:#fdf6ea;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;
+  background-image:radial-gradient(rgba(255,238,205,.55) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+.hero-inner{max-width:var(--max);margin:0 auto;padding:52px 20px 56px;position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.2em;color:#ffe0a8;border:1px solid rgba(255,224,168,.45);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{
+  font-family:var(--serif);font-size:clamp(34px,5vw,58px);letter-spacing:.06em;line-height:1.16;color:#fff;
+  text-shadow:0 2px 18px rgba(60,10,5,.35);
+}
+.hero-desc{margin:20px 0 0;max-width:560px;font-size:15.5px;color:#fbe7cd;line-height:1.85}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-btn-main{background:var(--gold);color:#40230a;font-weight:700;border:none;border-radius:999px;padding:11px 24px;font-size:14.5px;cursor:pointer;transition:.2s}
+.hero-btn-main:hover{background:#e0aa48}
+.hero-btn-sub{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.42);border-radius:999px;padding:11px 22px;font-size:14.5px;cursor:pointer;transition:.2s}
+.hero-btn-sub:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.hero-stat b{display:block;font-family:var(--serif);font-size:24px;color:#ffd98a;line-height:1.2}
+.hero-stat span{font-size:12.5px;color:#f0cdb0;letter-spacing:.08em}
+.hero-visual{position:relative}
+.hero-svg{width:100%;height:auto;filter:drop-shadow(0 12px 30px rgba(50,10,5,.35))}
+.hero-badge{
+  position:absolute;right:2%;bottom:-6px;background:#fff;color:var(--red-deep);border-radius:12px;
+  padding:10px 14px;box-shadow:var(--shadow-lg);font-size:12.5px;line-height:1.5;max-width:220px;
+}
+.hero-badge b{display:block;font-size:14px;color:var(--ink)}
+
+/* ===== 布局骨架：三栏门户 ===== */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:28px 20px 10px;
+  display:grid;grid-template-columns:184px minmax(0,1fr) 268px;gap:26px;align-items:start;
+}
+.sidebar-left{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.sidebar-right{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);display:flex;flex-direction:column;gap:18px}
+
+/* 频道索引 */
+.channel-box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:16px 14px;box-shadow:var(--shadow)}
+.channel-title{font-family:var(--serif);font-size:15px;color:var(--red-deep);letter-spacing:.1em;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.channel-list{display:flex;flex-direction:column;gap:2px}
+.channel-list a{display:flex;align-items:center;justify-content:space-between;font-size:13.5px;color:var(--ink-soft);padding:7px 8px;border-radius:7px;transition:.16s}
+.channel-list a span{font-size:11px;color:#b1a294}
+.channel-list a:hover,.channel-list a:focus-visible{background:var(--paper-2);color:var(--red-deep);outline:none}
+
+/* 侧栏小卡 */
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow)}
+.side-card h3{font-family:var(--serif);font-size:14.5px;color:var(--red-deep);letter-spacing:.08em;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.rank-list{counter-reset:rk;display:flex;flex-direction:column;gap:11px}
+.rank-list li{counter-increment:rk;display:flex;gap:10px;font-size:13.5px;line-height:1.5}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:20px;height:20px;border-radius:6px;background:var(--paper-2);color:var(--red-deep);
+  font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--red);color:#fff}
+.rank-list a:hover{color:var(--red)}
+.rank-meta{display:block;font-size:11.5px;color:#a4978a;margin-top:2px}
+.update-feed{display:flex;flex-direction:column;gap:10px;font-size:13px}
+.update-feed li{display:flex;gap:8px;line-height:1.55}
+.dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:8px}
+
+/* 主内容 */
+.main-col{min-width:0;display:flex;flex-direction:column;gap:26px}
+.section{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px 24px;box-shadow:var(--shadow);scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{font-family:var(--serif);font-size:20px;color:var(--red-deep);letter-spacing:.06em;position:relative;padding-left:14px}
+.section-head h2::before{content:"";position:absolute;left:0;top:6px;bottom:4px;width:4px;border-radius:3px;background:linear-gradient(var(--red),var(--gold))}
+.section-note{font-size:12.5px;color:#a4978a}
+.section p{margin:0 0 12px;color:var(--ink-soft)}
+.section p:last-child{margin-bottom:0}
+.section strong{color:var(--ink)}
+
+/* 概览 */
+.overview{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:22px;align-items:start}
+.overview-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.overview-figure img{width:100%;height:100%;object-fit:cover}
+.overview-figure figcaption{font-size:11.5px;color:#a4978a;padding:6px 8px;background:var(--paper-2);border-top:1px solid var(--line)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:.2s;min-width:0}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--line-strong)}
+.card-img{position:relative;aspect-ratio:4/3;background:var(--paper-2)}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-type{position:absolute;left:8px;top:8px;background:rgba(123,26,23,.92);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px;letter-spacing:.05em}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15px;color:var(--ink);line-height:1.4}
+.card-body h3 a:hover{color:var(--red)}
+.card-desc{font-size:12.8px;color:var(--ink-soft);line-height:1.65;margin:0;flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;color:#8a6a2f;background:var(--gold-soft);border-radius:999px;padding:2px 8px;line-height:1.6}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:#a4978a;border-top:1px dashed var(--line);padding-top:8px}
+.card-foot b{color:var(--red);font-size:12.5px}
+
+/* 更新列表 */
+.feed-list{display:flex;flex-direction:column}
+.feed-item{display:flex;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+.feed-item:last-child{border-bottom:none;padding-bottom:0}
+.feed-time{flex:none;width:66px;font-size:12px;color:#a4978a;letter-spacing:.02em;padding-top:2px}
+.feed-main{flex:1;min-width:0}
+.feed-main a{font-size:14px;font-weight:600;color:var(--ink)}
+.feed-main a:hover{color:var(--red)}
+.feed-main p{margin:2px 0 0;font-size:12.8px;color:var(--ink-soft);line-height:1.6}
+.feed-badge{flex:none;font-size:11px;color:var(--red);border:1px solid rgba(179,38,30,.35);border-radius:999px;padding:1px 8px;align-self:center}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.cat-item{display:flex;flex-direction:column;gap:3px;padding:12px 13px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#fffdf9,#fbf5ec);transition:.18s;min-width:0}
+.cat-item:hover{border-color:var(--gold);background:#fff}
+.cat-item b{font-size:14px;color:var(--ink)}
+.cat-item span{font-size:11.5px;color:#a4978a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cat-item[aria-pressed="true"]{border-color:var(--red);background:#fff3ef}
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.filter-bar .flabel{font-size:12.5px;color:#a4978a}
+.chip{font-size:12.5px;border:1px solid var(--line-strong);background:#fff;color:var(--ink-soft);border-radius:999px;padding:4px 12px;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--red);color:var(--red)}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.filter-empty{font-size:13.5px;color:#a4978a;padding:14px;border:1px dashed var(--line-strong);border-radius:var(--radius);text-align:center}
+
+/* 深度解析 */
+.article h3{font-family:var(--serif);font-size:16.5px;color:var(--red-deep);margin:20px 0 8px;letter-spacing:.04em}
+.article h3:first-child{margin-top:0}
+.article ul.bullets{display:flex;flex-direction:column;gap:7px;margin:0 0 12px}
+.article ul.bullets li{position:relative;padding-left:16px;font-size:14px;color:var(--ink-soft);line-height:1.75}
+.article ul.bullets li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px}
+.compare-panel{border:1px solid var(--line);border-radius:var(--radius);padding:13px 14px;background:var(--paper);min-width:0}
+.compare-panel b{display:block;font-size:13.5px;color:var(--red-deep);margin-bottom:6px}
+.compare-panel p{font-size:12.8px;margin:0;line-height:1.7}
+
+/* 体验指南步骤 */
+.steps{counter-reset:st;display:flex;flex-direction:column;gap:12px}
+.step{counter-increment:st;display:flex;gap:14px;align-items:flex-start;padding:13px 15px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);min-width:0}
+.step::before{
+  content:counter(st,decimal-leading-zero);flex:none;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--gold);
+  line-height:1.2;
+}
+.step b{display:block;font-size:14px;color:var(--ink);margin-bottom:3px}
+.step p{margin:0;font-size:13px;line-height:1.7}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);overflow:hidden}
+.faq details[open]{background:#fff;border-color:var(--line-strong)}
+.faq summary{
+  cursor:pointer;padding:12px 15px;font-size:14px;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:17px;color:var(--gold);font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid rgba(179,38,30,.4);outline-offset:-2px}
+.faq-body{padding:0 15px 14px;font-size:13.5px;color:var(--ink-soft);line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.comment{border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;background:#fffdf9;min-width:0}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--gold));color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none;font-weight:700}
+.comment-head b{font-size:13px;color:var(--ink)}
+.comment-head time{font-size:11px;color:#b1a294;margin-left:auto}
+.comment p{margin:0;font-size:13px;color:var(--ink-soft);line-height:1.7}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{display:flex;gap:14px;align-items:flex-start;min-width:0}
+.news-thumb{flex:none;width:96px;aspect-ratio:3/2;border-radius:8px;overflow:hidden;background:var(--paper-2)}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-body{min-width:0}
+.news-body h3{font-size:14.5px;margin-bottom:3px}
+.news-body h3 a:hover{color:var(--red)}
+.news-date{font-size:11.5px;color:#a4978a;letter-spacing:.03em}
+.news-body p{margin:4px 0 0;font-size:12.8px;line-height:1.65}
+
+/* 相关推荐标签索引 */
+.rec-index{display:flex;flex-wrap:wrap;gap:9px}
+.rec-index a{font-size:13px;color:var(--ink-soft);border:1px solid var(--line-strong);border-radius:999px;padding:5px 13px;transition:.18s;background:#fff}
+.rec-index a:hover{background:var(--red);border-color:var(--red);color:#fff}
+.rec-index a i{font-style:normal;font-size:11px;color:#b1a294;margin-left:5px}
+.rec-index a:hover i{color:#ffd7a8}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px;display:flex;flex-direction:column;gap:14px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--line))}
+.tl-item{position:relative;min-width:0}
+.tl-item::before{content:"";position:absolute;left:-21px;top:7px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--red)}
+.tl-time{font-size:11.5px;color:var(--red);letter-spacing:.05em;font-weight:600}
+.tl-item b{display:block;font-size:14px;color:var(--ink);margin:1px 0 2px}
+.tl-item p{margin:0;font-size:12.8px;line-height:1.65}
+
+/* 证言 */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.quote{border-left:3px solid var(--gold);background:var(--paper);border-radius:0 var(--radius) var(--radius) 0;padding:13px 15px;min-width:0}
+.quote p{margin:0 0 8px;font-size:13.3px;color:var(--ink);line-height:1.75}
+.quote cite{font-style:normal;font-size:12px;color:#a4978a}
+
+/* 页尾 */
+.footer{background:#33221c;color:#d8c7b8;margin-top:34px;font-size:13px}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:38px 20px 22px;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand .brand-text{color:#f3dfc0;font-size:18px}
+.footer p{line-height:1.8;margin:0 0 8px;color:#b7a595}
+.footer h4{font-size:13.5px;color:#f0dcbe;letter-spacing:.1em;margin-bottom:11px;font-family:var(--serif)}
+.footer-links{display:flex;flex-direction:column;gap:7px}
+.footer-links a{color:#b7a595;font-size:12.8px}
+.footer-links a:hover{color:#ffd98a}
+.footer-bottom{border-top:1px solid #4a332b;padding:14px 20px 24px;max-width:var(--max);margin:0 auto;font-size:12px;color:#8f7c6d;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .layout{grid-template-columns:168px minmax(0,1fr) 240px;gap:20px}
+  .search-input{width:140px}
+  .search-input:focus{width:160px}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px}
+  .sidebar-left{position:static;grid-column:1/-1;order:-1}
+  .channel-box{padding:12px}
+  .channel-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channel-list a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;background:#fff}
+  .channel-list a span{display:none}
+  .channel-title{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:40px 20px 44px}
+  .hero-visual{max-width:460px}
+  .overview{grid-template-columns:1fr}
+  .overview-figure{max-width:320px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px}
+  .head-inner{padding:0 14px;gap:10px}
+  .nav{display:none}
+  .brand-text{font-size:16.5px}
+  .brand-sub{display:none}
+  .search-input{width:120px;font-size:12.5px}
+  .search-input:focus{width:130px}
+  .btn-ghost{display:none}
+  .layout{grid-template-columns:1fr;padding:18px 14px 6px;gap:18px}
+  .sidebar-right{position:static}
+  .section{padding:18px 16px;border-radius:12px}
+  .section-head h2{font-size:18px}
+  .hero-inner{padding:32px 14px 36px}
+  .hero-stats{gap:20px}
+  .compare{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .cat-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+  .footer-inner{grid-template-columns:1fr;gap:22px;padding:28px 14px 16px}
+  .footer-bottom{flex-direction:column;gap:6px}
+  .news-thumb{width:78px}
+  .annbar .ann-inner{padding:0 14px}
+  .ann-link{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar" role="region" aria-label="最新更新公告">
+  <div class="ann-inner">
+    <span class="ann-tag">本周新增</span>
+    <span class="ann-track">庙会歌舞走秀条目新增 14 场：腊月廿三「社火开街巡游」、正月十五「龙灯高跷走秀」节目单已上线，含演出时段与观演动线。</span>
+    <a class="ann-link" href="#latest">查看全部更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="庙会歌舞走秀首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="庙会歌舞走秀标志：灯笼与彩带">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c8912f"/><stop offset="1" stop-color="#b3261e"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg1)"/>
+        <path d="M20 7c3.4 0 5.6 2.4 5.6 5.6 0 4.6-5.6 9.4-5.6 9.4s-5.6-4.8-5.6-9.4C14.4 9.4 16.6 7 20 7z" fill="#fdf3e2"/>
+        <circle cx="20" cy="12.4" r="2.1" fill="#b3261e"/>
+        <path d="M12 24.5c3.2 1.4 5.4 1.4 8 0s4.8-1.4 8 0" fill="none" stroke="#fdf3e2" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 30c3.2 1.4 5.4 1.4 8 0s4.8-1.4 8 0" fill="none" stroke="#f4e3bf" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+      </svg>
+      <span>
+        <span class="brand-text">庙会歌舞走秀</span>
+        <span class="brand-sub">FOLK PARADE</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选节目</a>
+      <a href="#latest">最新更新</a>
+      <a href="#category">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观演指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-wrap">
+        <input class="search-input" id="siteSearch" type="search" placeholder="搜节目 / 类型 / 场次" aria-label="站内搜索节目、类型或场次">
+      </div>
+      <button class="btn-primary" type="button" id="jumpFeatured">看节目单</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker">民俗演出 · 巡游走秀 · 舞台节目</span>
+      <h1>庙会歌舞走秀</h1>
+      <p class="hero-desc">从正月的社火巡游、龙灯高跷，到庙前戏台的秧歌小场与民俗服饰走秀，这里按场次整理节目单、看点、时段与观演动线，帮你在人潮里找准站位、看全一整场。</p>
+      <div class="hero-actions">
+        <button class="hero-btn-main" type="button" id="heroGo">浏览本期节目单</button>
+        <a class="hero-btn-sub" href="#guide">第一次看怎么选</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>126</b><span>在册节目条目</span></div>
+        <div class="hero-stat"><b>23</b><span>本期新增场次</span></div>
+        <div class="hero-stat"><b>9</b><span>覆盖庙会类型</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-svg" viewBox="0 0 460 320" role="img" aria-label="庙会舞台与巡游走秀场景插画">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffd79a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd79a" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="lantern" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffcf6b"/><stop offset="1" stop-color="#e0563a"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="460" height="320" fill="url(#sky)"/>
+        <!-- 远山 -->
+        <path d="M0 176 L70 128 L128 168 L196 112 L268 170 L338 126 L460 178 L460 220 L0 220 Z" fill="#7d1a17" opacity=".45"/>
+        <!-- 戏台 -->
+        <rect x="132" y="150" width="196" height="12" rx="3" fill="#5e1512"/>
+        <rect x="140" y="162" width="14" height="70" fill="#7d1a17"/>
+        <rect x="306" y="162" width="14" height="70" fill="#7d1a17"/>
+        <path d="M124 150 L230 108 L336 150 Z" fill="#8e1f1a"/>
+        <path d="M124 150 L230 108 L336 150 Z" fill="none" stroke="#ffd98a" stroke-width="2" opacity=".7"/>
+        <path d="M160 152 L230 124 L300 152" fill="none" stroke="#ffd98a" stroke-width="1.6" opacity=".55"/>
+        <!-- 舞台人物走秀 -->
+        <g>
+          <circle cx="196" cy="176" r="7" fill="#ffe3b3"/>
+          <path d="M196 183 L196 206" stroke="#ffe3b3" stroke-width="3" stroke-linecap="round"/>
+          <path d="M186 222 L196 206 L206 222" stroke="#ffcf6b" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+          <path d="M196 190 L182 198 M196 190 L210 198" stroke="#ffe3b3" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g>
+          <circle cx="230" cy="172" r="7.5" fill="#fff2d6"/>
+          <path d="M230 180 L230 205" stroke="#fff2d6" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M219 223 L230 205 L241 223" stroke="#ffb65c" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+          <path d="M230 188 L214 196 M230 188 L246 196" stroke="#fff2d6" stroke-width="3.2" stroke-linecap="round"/>
+          <rect x="222" y="163" width="16" height="4" rx="2" fill="#ffcf6b"/>
+        </g>
+        <g>
+          <circle cx="264" cy="176" r="7" fill="#ffe3b3"/>
+          <path d="M264 183 L264 206" stroke="#ffe3b3" stroke-width="3" stroke-linecap="round"/>
+          <path d="M254 222 L264 206 L274 222" stroke="#ffcf6b" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+          <path d="M264 190 L250 198 M264 190 L278 198" stroke="#ffe3b3" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <!-- 灯笼串 -->
+        <path d="M0 44 Q115 78 230 44 T460 44" fill="none" stroke="#ffd98a" stroke-width="1.6" opacity=".65"/>
+        <g fill="url(#lantern)">
+          <ellipse cx="60" cy="62" rx="12" ry="15"/><ellipse cx="150" cy="76" rx="12" ry="15"/>
+          <ellipse cx="240" cy="72" rx="12" ry="15"/><ellipse cx="330" cy="72" rx="12" ry="15"/>
+          <ellipse cx="412" cy="58" rx="12" ry="15"/>
+        </g>
+        <g fill="#7d1a17">
+          <rect x="52" y="45" width="16" height="4" rx="2"/><rect x="52" y="77" width="16" height="4" rx="2"/>
+          <rect x="142" y="59" width="16" height="4" rx="2"/><rect x="142" y="91" width="16" height="4" rx="2"/>
+          <rect x="232" y="55" width="16" height="4" rx="2"/><rect x="232" y="87" width="16" height="4" rx="2"/>
+          <rect x="322" y="55" width="16" height="4" rx="2"/><rect x="322" y="87" width="16" height="4" rx="2"/>
+          <rect x="404" y="41" width="16" height="4" rx="2"/><rect x="404" y="73" width="16" height="4" rx="2"/>
+        </g>
+        <!-- 地面与人潮剪影 -->
+        <path d="M0 232 L460 232 L460 320 L0 320 Z" fill="#6a1a15" opacity=".55"/>
+        <g fill="#4a100d" opacity=".85">
+          <circle cx="46" cy="252" r="9"/><rect x="38" y="260" width="16" height="34" rx="7"/>
+          <circle cx="86" cy="246" r="9"/><rect x="78" y="254" width="16" height="40" rx="7"/>
+          <circle cx="356" cy="248" r="9"/><rect x="348" y="256" width="16" height="38" rx="7"/>
+          <circle cx="400" cy="254" r="9"/><rect x="392" y="262" width="16" height="32" rx="7"/>
+          <circle cx="432" cy="246" r="9"/><rect x="424" y="254" width="16" height="40" rx="7"/>
+        </g>
+      </svg>
+      <div class="hero-badge">
+        <b>正月场次最密</b>
+        初八至十六，每日 3—5 场巡游走秀，建议按动线顺看。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="sidebar-left" aria-label="频道索引">
+    <div class="channel-box">
+      <div class="channel-title">频道索引</div>
+      <nav class="channel-list" aria-label="内容频道">
+        <a href="#featured">社火巡游 <span>32</span></a>
+        <a href="#featured">秧歌小场 <span>21</span></a>
+        <a href="#featured">龙灯高跷 <span>18</span></a>
+        <a href="#featured">民俗服饰走秀 <span>16</span></a>
+        <a href="#featured">庙前戏台 <span>14</span></a>
+        <a href="#featured">锣鼓乐队 <span>12</span></a>
+        <a href="#featured">非遗绝活 <span>9</span></a>
+        <a href="#featured">亲子互动场 <span>8</span></a>
+        <a href="#latest">节目单更新 <span>23</span></a>
+        <a href="#guide">观演动线 <span>6</span></a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main-col">
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2>庙会歌舞走秀的领域概览</h2>
+        <span class="section-note">2026 年冬季庙会季</span>
+      </div>
+      <div class="overview">
+        <div>
+          <p>庙会歌舞走秀是庙会期间以巡游、舞台、走场三种形态呈现的民俗表演集合。它通常由四类内容构成：一是<strong>社火巡游</strong>，包含抬阁、背阁、旱船、竹马、舞狮开街；二是<strong>舞台歌舞</strong>，如秧歌小场、腰鼓舞、花鼓灯选段；三是<strong>技艺走场</strong>，以高跷、龙灯、板凳龙为代表，靠队形变化撑住整条街；四是近年回归的<strong>民俗服饰走秀</strong>，把汉服、马面裙、戏服元素放上临时 T 台。</p>
+          <p>当前的看点集中在三处：腊月廿三到除夕的开街预演，人少、机位松；正月初八至十六的密集场次，巡游走秀一天能排三到五场；元宵前后的灯会联动场，龙灯与花灯同框。每一场的时间、路线、队形规模差别很大，看之前先确认是固定舞台还是流动巡游，直接决定你要提前多久占位。</p>
+          <p>对第一次接触的人，建议先看一场<strong>社火开街巡游</strong>建立整体印象，再挑一场秧歌小场听清唱词与锣鼓点，最后看高跷或龙灯收尾。想拍民俗服饰走秀，则优先挑有固定 T 台与灯光安排的场次。</p>
+        </div>
+        <figure class="overview-figure">
+          <img src="https://picsum.photos/seed/miaohui-guowei21/400/500" width="400" height="500" loading="lazy" alt="庙会巡游队伍与彩旗装点的街道场景">
+          <figcaption>巡游走秀常在主街流动进行</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <h2>精选节目条目</h2>
+        <span class="section-note">按场次热度排序，共 9 条</span>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card" data-cat="巡游" data-key="社火 开街 舞狮 巡游">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/shehuo-kaijie07/400/300" width="400" height="300" loading="lazy" alt="社火开街巡游舞狮队行进画面">
+            <span class="card-type">社火巡游</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">社火开街大巡游</a></h3>
+            <p class="card-desc">由舞狮、旱船、竹马、抬阁组成的开场队伍，从庙前牌楼一路走到主街尽头，全程约 40 分钟，队形会在三个路口停顿展演。</p>
+            <div class="tagrow"><span class="tag">舞狮</span><span class="tag">旱船</span><span class="tag">开街</span></div>
+            <div class="card-foot"><span>热度 <b>9.6</b></span><span>正月 初八 / 初十</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="走秀" data-key="民俗 服饰 走秀 汉服">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/minsu-zouxiu14/400/300" width="400" height="300" loading="lazy" alt="民俗服饰走秀演员在庙会舞台列队">
+            <span class="card-type">服饰走秀</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">民俗服饰 T 台走秀</a></h3>
+            <p class="card-desc">把马面裙、对襟袄、戏服靠旗搬上庙前临时 T 台，分「冬装」「婚俗」「戏装」三组出场，配锣鼓与唢呐现场伴奏。</p>
+            <div class="tagrow"><span class="tag">马面裙</span><span class="tag">戏装</span><span class="tag">T 台</span></div>
+            <div class="card-foot"><span>热度 <b>9.2</b></span><span>每晚 19:30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技艺" data-key="高跷 龙灯 走场 队形">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/gaoqiao-longdeng09/400/300" width="400" height="300" loading="lazy" alt="高跷队与龙灯在庙会主街走场">
+            <span class="card-type">技艺走场</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">高跷龙灯组合走场</a></h3>
+            <p class="card-desc">高跷队在前开道、龙灯在后盘旋，两队在广场做一次「龙穿花」交叉，是全季队形变化最复杂的一场，适合站高处俯拍。</p>
+            <div class="tagrow"><span class="tag">高跷</span><span class="tag">龙灯</span><span class="tag">队形</span></div>
+            <div class="card-foot"><span>热度 <b>9.0</b></span><span>元宵 前夜</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舞台" data-key="秧歌 小场 唱词 锣鼓">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yangge-xiaochang33/400/300" width="400" height="300" loading="lazy" alt="庙前戏台秧歌小场演出">
+            <span class="card-type">舞台歌舞</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">秧歌小场《拜新年》</a></h3>
+            <p class="card-desc">六人小场秧歌，唱词清楚、锣鼓点规整，是少数能听清内容的舞台场次，适合带长辈和孩子坐在前排条凳上慢慢看。</p>
+            <div class="tagrow"><span class="tag">秧歌</span><span class="tag">唱词</span><span class="tag">小场</span></div>
+            <div class="card-foot"><span>热度 <b>8.7</b></span><span>每日 15:00</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="巡游" data-key="板凳龙 夜场 灯火 巡游">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/bandeng-long18/400/300" width="400" height="300" loading="lazy" alt="夜间板凳龙灯火巡游队伍">
+            <span class="card-type">夜场巡游</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">板凳龙夜巡</a></h3>
+            <p class="card-desc">上百节板凳接成龙身，每节带灯，天黑后从庙埕出发绕行三圈。队伍拐弯时最出画面，但需提前半小时站到弯道内侧。</p>
+            <div class="tagrow"><span class="tag">板凳龙</span><span class="tag">夜场</span><span class="tag">灯火</span></div>
+            <div class="card-foot"><span>热度 <b>8.9</b></span><span>正月 十四 / 十五</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技艺" data-key="非遗 绝活 变脸 喷火">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/feiyi-juehuo12/400/300" width="400" height="300" loading="lazy" alt="非遗绝活变脸与喷火表演">
+            <span class="card-type">非遗绝活</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">变脸与喷火绝活</a></h3>
+            <p class="card-desc">庙会里最稳的压场节目，每场 12 分钟，含 8 次变脸与 2 次喷火。前排会被热气扫到，怕惊的幼儿建议坐后排。</p>
+            <div class="tagrow"><span class="tag">变脸</span><span class="tag">喷火</span><span class="tag">非遗</span></div>
+            <div class="card-foot"><span>热度 <b>8.5</b></span><span>每日 17:00 / 20:00</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舞台" data-key="腰鼓 花鼓灯 群舞 舞台">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yaogu-huagudeng25/400/300" width="400" height="300" loading="lazy" alt="腰鼓队与花鼓灯群舞舞台演出">
+            <span class="card-type">舞台歌舞</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">腰鼓与花鼓灯群舞</a></h3>
+            <p class="card-desc">四十人腰鼓队加花鼓灯选段，节奏快、走位大，是舞台区人数最多的一场，靠前排中间位置能看到完整的队形开合。</p>
+            <div class="tagrow"><span class="tag">腰鼓</span><span class="tag">花鼓灯</span><span class="tag">群舞</span></div>
+            <div class="card-foot"><span>热度 <b>8.3</b></span><span>周末 16:30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子" data-key="亲子 互动 小戏 手作">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/qinzi-hudong06/400/300" width="400" height="300" loading="lazy" alt="亲子互动小戏与手作体验区">
+            <span class="card-type">亲子互动</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">亲子小戏与手作场</a></h3>
+            <p class="card-desc">半小时小戏加灯笼手作，孩子可以上台跟着学两个秧歌步。场次短、退场快，适合安排在下午体力低谷时段。</p>
+            <div class="tagrow"><span class="tag">亲子</span><span class="tag">小戏</span><span class="tag">手作</span></div>
+            <div class="card-foot"><span>热度 <b>8.1</b></span><span>每日 14:00</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="巡游" data-key="锣鼓 乐队 开道 巡游">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/luogu-yuedui41/400/300" width="400" height="300" loading="lazy" alt="锣鼓乐队为巡游队伍开道">
+            <span class="card-type">锣鼓乐队</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">锣鼓乐队开道队</a></h3>
+            <p class="card-desc">巡游的先声队伍，二十四面大鼓加钹镲，走在队伍最前面。想看整体调度就跟着它走，能完整走完一条巡游路线。</p>
+            <div class="tagrow"><span class="tag">锣鼓</span><span class="tag">开道</span><span class="tag">巡游</span></div>
+            <div class="card-foot"><span>热度 <b>8.0</b></span><span>每场巡游前 10 分钟</span></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-empty" id="searchEmpty" hidden>没有找到匹配的节目，试试「高跷」「走秀」「锣鼓」等关键词。</p>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="latest">
+      <div class="section-head">
+        <h2>最新更新与场次动态</h2>
+        <span class="section-note">2026 年 12 月 3 日 更新</span>
+      </div>
+      <ul class="feed-list">
+        <li class="feed-item">
+          <span class="feed-time">12-03</span>
+          <div class="feed-main"><a href="#featured">社火开街大巡游</a><p>新增正月初十场次，路线延长至南街口，全程由 40 分钟调整为 52 分钟。</p></div>
+          <span class="feed-badge">新增</span>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">12-03</span>
+          <div class="feed-main"><a href="#featured">民俗服饰 T 台走秀</a><p>「婚俗」组服饰更新为六套，新增凤冠与霞帔组合，出场顺序调整到第二组。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">12-02</span>
+          <div class="feed-main"><a href="#featured">高跷龙灯组合走场</a><p>元宵前夜场确认，广场「龙穿花」交叉由一次增加到两次，第二次在收尾。</p></div>
+          <span class="feed-badge">定档</span>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">12-02</span>
+          <div class="feed-main"><a href="#featured">板凳龙夜巡</a><p>龙身节数由 86 节扩到 104 节，巡行圈数维持三圈，弯道内侧预留观演区。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">12-01</span>
+          <div class="feed-main"><a href="#featured">秧歌小场《拜新年》</a><p>唱词本重排，第二段加入本地方言衬词，字幕板同步上线。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">11-30</span>
+          <div class="feed-main"><a href="#featured">变脸与喷火绝活</a><p>为兼顾安全，喷火环节由两次减为一次，移至节目末尾，前排围栏后撤一米。</p></div>
+          <span class="feed-badge">调整</span>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">11-29</span>
+          <div class="feed-main"><a href="#featured">腰鼓与花鼓灯群舞</a><p>腰鼓队补入 8 名新队员，队形由四列改为五列，舞台区加设两侧返听。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">11-28</span>
+          <div class="feed-main"><a href="#featured">亲子小戏与手作场</a><p>灯笼手作材料包增加至 120 份，报名改为现场领号，不再提前预约。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">11-27</span>
+          <div class="feed-main"><a href="#featured">锣鼓乐队开道队</a><p>新增晚间巡游开道场，鼓点改为「急急风」开场，与白天版本区分。</p></div>
+        </li>
+        <li class="feed-item">
+          <span class="feed-time">11-26</span>
+          <div class="feed-main"><a href="#news">庙会歌舞走秀整体排期</a><p>全季 126 个条目完成排期，腊月廿三预演场首次开放观众入场。</p></div>
+          <span class="feed-badge">排期</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="category">
+      <div class="section-head">
+        <h2>按类型找节目</h2>
+        <span class="section-note">点击筛选上方精选条目</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="节目类型筛选">
+        <span class="flabel">类型：</span>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="巡游" aria-pressed="false">巡游</button>
+        <button class="chip" type="button" data-filter="舞台" aria-pressed="false">舞台歌舞</button>
+        <button class="chip" type="button" data-filter="技艺" aria-pressed="false">技艺走场</button>
+        <button class="chip" type="button" data-filter="走秀" aria-pressed="false">服饰走秀</button>
+        <button class="chip" type="button" data-filter="亲子" aria-pressed="false">亲子互动</button>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><b>社火巡游</b><span>舞狮 · 旱船 · 抬阁</span></a>
+        <a class="cat-item" href="#featured"><b>秧歌小场</b><span>唱词 · 锣鼓点</span></a>
+        <a class="cat-item" href="#featured"><b>龙灯高跷</b><span>队形 · 走场</span></a>
+        <a class="cat-item" href="#featured"><b>民俗服饰走秀</b><span>马面裙 · 戏装</span></a>
+        <a class="cat-item" href="#featured"><b>庙前戏台</b><span>小戏 · 折子</span></a>
+        <a class="cat-item" href="#featured"><b>锣鼓乐队</b><span>开道 · 急急风</span></a>
+        <a class="cat-item" href="#featured"><b>非遗绝活</b><span>变脸 · 喷火</span></a>
+        <a class="cat-item" href="#featured"><b>亲子互动场</b><span>小戏 · 手作</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section article" id="deep">
+      <div class="section-head">
+        <h2>深度解析：三类场次到底差在哪</h2>
+        <span class="section-note">判断依据与选择方法</span>
+      </div>
+      <h3>巡游走秀与舞台演出：看的是两种东西</h3>
+      <p>巡游走秀的核心是<strong>移动中的队形</strong>，你看到的是整条街的空间关系；舞台演出看的是<strong>固定视点内的完整段落</strong>。前者很难拍全，后者容易坐定但受制于座位。第一次来的人常犯的错，是把巡游当成舞台演出，提前一小时守在起点，结果队伍三分钟就过去了。</p>
+      <p>正确的做法是反向操作：巡游要跟着走，舞台要提前坐。巡游的最佳观演位置不在起点，而在队伍需要转弯或停驻展演的路口，那里速度慢、队形会展开。</p>
+
+      <h3>社火、秧歌、高跷、龙灯的具体区别</h3>
+      <ul class="bullets">
+        <li><strong>社火巡游</strong>：综合性最强，包含舞狮、旱船、竹马、抬阁，节奏偏热闹，适合建立整体印象。</li>
+        <li><strong>秧歌小场</strong>：人数少、有唱词，内容最「可读」，适合想听懂在唱什么的人。</li>
+        <li><strong>高跷走场</strong>：靠身高与队形取胜，视觉冲击强，但互动少，适合拍照。</li>
+        <li><strong>龙灯板凳龙</strong>：夜场专属，灯火与盘旋是核心，观演体验高度依赖站位与天色。</li>
+      </ul>
+
+      <h3>民俗服饰走秀与传统歌舞的判断维度</h3>
+      <div class="compare">
+        <div class="compare-panel">
+          <b>民俗服饰走秀</b>
+          <p>看服装组别、出场顺序与伴奏配置。有固定 T 台与灯光的场次，出片率远高于临时走场；分「冬装 / 婚俗 / 戏装」三组的场次信息量更大。</p>
+        </div>
+        <div class="compare-panel">
+          <b>传统歌舞（秧歌、腰鼓）</b>
+          <p>看队形规模与锣鼓编制。四十人以上的腰鼓队走位大，需要宽视角；六人秧歌小场则要靠近，否则听不清唱词。</p>
+        </div>
+      </div>
+
+      <h3>一场值不值得投入时间的三个判断点</h3>
+      <ul class="bullets">
+        <li>是否有<strong>固定展演点</strong>：有停驻展演的场次，观演质量明显高于纯通过式巡游。</li>
+        <li>是否<strong>有现场伴奏</strong>：锣鼓、唢呐现场演奏与录音播放，气氛差距很大。</li>
+        <li>是否<strong>与其他场次冲突</strong>：密集场次常在同一时段，需要按动线取舍，别贪多。</li>
+      </ul>
+      <p>把这三点对上节目单，基本能在十分钟内决定这一晚看哪两场。庙会歌舞走秀的乐趣不在看全，而在看对。</p>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>观演顺序与消费路径</h2>
+        <span class="section-note">按时间与体力安排</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div><b>先看一场社火开街巡游</b><p>作为开场，用一场综合巡游熟悉场地、人流与声音强度，同时确定后面几场的站位。</p></div>
+        </div>
+        <div class="step">
+          <div><b>下午安排秧歌小场或亲子场</b><p>体力低谷时段选坐着看的场次，唱词清楚的秧歌小场最适合，带孩子的直接去亲子手作场。</p></div>
+        </div>
+        <div class="step">
+          <div><b>傍晚守舞台看群舞与绝活</b><p>腰鼓群舞与变脸喷火集中在 16:30 到 17:30，提前 20 分钟到场即可拿到中前区位置。</p></div>
+        </div>
+        <div class="step">
+          <div><b>夜间跟着龙灯与板凳龙走</b><p>夜场不要死守一个点，跟着队伍走两段，在弯道内侧停一次，能拍到盘旋最完整的画面。</p></div>
+        </div>
+      </div>
+      <p style="margin-top:14px">比较同类场次时，优先比「展演点数量」和「伴奏形式」，其次比时长。时长最长的场次不一定最好看，很多 20 分钟的走场比 50 分钟的巡游更抓人。</p>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <span class="section-note">6 个高频提问</span>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>庙会歌舞走秀一般什么时候场次最多？</summary>
+          <div class="faq-body">正月初八到十六最密集，一天常有三到五场巡游走秀，舞台场次固定在午后与傍晚。腊月廿三到除夕是预演期，场次少但人少、机位松，适合拍照和完整看一遍流程。</div>
+        </details>
+        <details>
+          <summary>社火巡游和秧歌小场有什么区别？</summary>
+          <div class="faq-body">社火巡游是移动的综合队伍，包含舞狮、旱船、抬阁，看的是整体气势与队形；秧歌小场是固定的六到八人小舞台演出，有唱词和锣鼓点，看的是内容。想拍照选前者，想听懂选后者。</div>
+        </details>
+        <details>
+          <summary>第一次看，从哪个节目开始比较好？</summary>
+          <div class="faq-body">建议从社火开街大巡游开始，它把庙会歌舞走秀的主要元素都过了一遍，看完就知道自己更喜欢哪一类，再按分类挑第二场。带孩子的话可以直接从亲子小戏与手作场入门。</div>
+        </details>
+        <details>
+          <summary>民俗服饰走秀和马面裙街拍有什么不同？</summary>
+          <div class="faq-body">走秀是有固定 T 台、出场顺序和现场伴奏的演出，分「冬装」「婚俗」「戏装」等组别；街拍是游客自发的穿着行为。想看完整服饰组合和出场编排，选有 T 台与灯光的正式场次。</div>
+        </details>
+        <details>
+          <summary>高跷龙灯这类走场，评判好坏看什么？</summary>
+          <div class="faq-body">主要看队形变化次数、交叉动作是否完整、伴奏是否现场。以高跷龙灯组合走场为例，「龙穿花」交叉的次数和完成度是核心指标，其次是整条队伍的行进节奏是否整齐。</div>
+        </details>
+        <details>
+          <summary>夜场巡游和白天巡游该选哪个？</summary>
+          <div class="faq-body">夜场以板凳龙、龙灯为主，灯火效果是白天没有的，但拍摄难度高、走动多；白天巡游看得清队形与服饰细节，适合带老人孩子。时间允许的话，白天看社火、夜里看龙灯，各取所长。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2>观众评论</h2>
+        <span class="section-note">14 条来自现场</span>
+      </div>
+      <div class="comments">
+        <div class="comment"><div class="comment-head"><span class="avatar">林</span><b>林间小满</b><time>12-03</time></div><p>社火开街那场真的值，抬阁从面前过的时候整条街都在喊。就是人太多，站后排基本只能看人头。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">陈</span><b>陈默看戏</b><time>12-03</time></div><p>秧歌小场的唱词比想象中清楚，字幕板帮了大忙。六个人撑起一整场，锣鼓点很稳。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">阿</span><b>阿柚不加冰</b><time>12-02</time></div><p>服饰走秀的「婚俗」组最好看，凤冠那套出场时全场都在拍。冬装组稍显平淡。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">朱</span><b>朱家三叔</b><time>12-02</time></div><p>板凳龙拐弯那下确实精彩，但人挤得厉害，建议早点去弯道内侧占位。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">周</span><b>周三下午</b><time>12-01</time></div><p>变脸喷火改成末尾一次之后，节奏反而更顺了，不会被突然的热气吓到。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">许</span><b>许一川</b><time>12-01</time></div><p>高跷龙灯组合走场的「龙穿花」看了两遍，第二次收尾那次队形更完整。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">何</span><b>何小满</b><time>11-30</time></div><p>带娃去了亲子手作场，灯笼材料包够用，孩子跟着学秧歌步学得很起劲。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">吴</span><b>吴门桥边</b><time>11-30</time></div><p>腰鼓队扩到四十人之后舞台有点挤，两侧的队员动作看不太全，但气势确实足。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">郑</span><b>郑北望</b><time>11-29</time></div><p>锣鼓开道队跟着走完全程，比守在原地看有意思多了，一路听着鼓点走。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">苏</span><b>苏木木</b><time>11-29</time></div><p>感觉夜场巡游比白天更值得看，灯光一打，龙灯完全是另一种东西。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">钱</span><b>钱塘旧事</b><time>11-28</time></div><p>旱船那段的划桨动作有点敷衍，比起小时候看的差了些，其他节目还行。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">方</span><b>方寸之间</b><time>11-28</time></div><p>第一次来按指南的顺序看的，先巡游再秧歌晚上龙灯，一天下来不累，节奏刚好。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">韩</span><b>韩江雪</b><time>11-27</time></div><p>高跷队的身高优势太明显了，站在人群后面也能看到，这点比舞狮友好。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">罗</span><b>罗盘向北</b><time>11-27</time></div><p>整体不错，就是几个场次时间撞在一起，只能二选一，希望排期能再错开一点。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2>相关资讯</h2>
+        <span class="section-note">6 条动态</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-shehuo-01/600/400" width="600" height="400" loading="lazy" alt="社火巡游新场次排期公告配图"></div>
+          <div class="news-body">
+            <h3><a href="#latest">社火开街巡游新增正月初十场次</a></h3>
+            <time class="news-date">2026-12-03</time>
+            <p>路线延长至南街口，全程增至 52 分钟，新增一个路口停驻展演点。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-zouxiu-02/600/400" width="600" height="400" loading="lazy" alt="民俗服饰走秀婚俗组服饰更新图"></div>
+          <div class="news-body">
+            <h3><a href="#latest">民俗服饰走秀更新「婚俗」组六套服饰</a></h3>
+            <time class="news-date">2026-12-03</time>
+            <p>新增凤冠与霞帔组合，出场顺序调整至第二组，伴奏加入唢呐。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-longdeng-03/600/400" width="600" height="400" loading="lazy" alt="板凳龙节数扩充后的夜巡画面"></div>
+          <div class="news-body">
+            <h3><a href="#latest">板凳龙夜巡扩至 104 节</a></h3>
+            <time class="news-date">2026-12-02</time>
+            <p>巡行圈数维持三圈，弯道内侧新设观演区，建议提前半小时入场。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-juehuo-04/600/400" width="600" height="400" loading="lazy" alt="变脸喷火节目安全调整说明配图"></div>
+          <div class="news-body">
+            <h3><a href="#latest">变脸与喷火节目调整安全距离</a></h3>
+            <time class="news-date">2026-11-30</time>
+            <p>喷火环节减为一次并移至末尾，前排围栏后撤一米，观演区重新划线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-yaogu-05/600/400" width="600" height="400" loading="lazy" alt="腰鼓队扩充队员后的群舞排练"></div>
+          <div class="news-body">
+            <h3><a href="#latest">腰鼓队补入八名新队员，队形改五列</a></h3>
+            <time class="news-date">2026-11-29</time>
+            <p>舞台区加设两侧返听，群舞走位范围扩大，前排中间视角最佳。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/news-paiqi-06/600/400" width="600" height="400" loading="lazy" alt="庙会歌舞走秀全季排期完成配图"></div>
+          <div class="news-body">
+            <h3><a href="#latest">庙会歌舞走秀全季 126 个条目完成排期</a></h3>
+            <time class="news-date">2026-11-26</time>
+            <p>腊月廿三预演场首次开放观众入场，正月密集场次按动线重新排序。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <h2>相关推荐方向</h2>
+        <span class="section-note">延伸内容与具体条目</span>
+      </div>
+      <div class="rec-index">
+        <a href="#featured">抬阁与背阁 <i>造型</i></a>
+        <a href="#featured">旱船划桨动作 <i>细节</i></a>
+        <a href="#featured">竹马队形 <i>走场</i></a>
+        <a href="#featured">社火脸谱 <i>妆造</i></a>
+        <a href="#featured">花鼓灯选段 <i>舞蹈</i></a>
+        <a href="#featured">戏服靠旗 <i>服饰</i></a>
+        <a href="#featured">灯笼手作 <i>体验</i></a>
+        <a href="#featured">急急风鼓点 <i>伴奏</i></a>
+      </div>
+    </section>
+
+    <!-- 11 补充：时间线 -->
+    <section class="section" id="timeline">
+      <div class="section-head">
+        <h2>庙会季节目时间线</h2>
+        <span class="section-note">从预演到元宵</span>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-time">腊月廿三</span>
+          <b>开街预演场</b>
+          <p>社火巡游首次完整走线，人少、机位松，适合完整看一遍流程。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">正月初八起</span>
+          <b>密集场次期</b>
+          <p>巡游走秀每日三到五场，舞台场次固定在 15:00 与 19:30。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">正月十四</span>
+          <b>板凳龙夜巡</b>
+          <p>104 节龙身绕行三圈，弯道内侧设观演区。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">元宵前夜</span>
+          <b>高跷龙灯组合走场</b>
+          <p>「龙穿花」交叉两次，第二次在收尾，是全程队形最复杂的一段。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">正月十六</span>
+          <b>收尾群舞</b>
+          <p>腰鼓与花鼓灯群舞合演，四十人腰鼓队完成最后一轮走位。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="sidebar-right" aria-label="榜单与更新流">
+    <div class="side-card">
+      <h3>本期热度榜</h3>
+      <ol class="rank-list">
+        <li><div><a href="#featured">社火开街大巡游</a><span class="rank-meta">巡游 · 热度 9.6</span></div></li>
+        <li><div><a href="#featured">民俗服饰 T 台走秀</a><span class="rank-meta">走秀 · 热度 9.2</span></div></li>
+        <li><div><a href="#featured">高跷龙灯组合走场</a><span class="rank-meta">技艺 · 热度 9.0</span></div></li>
+        <li><div><a href="#featured">板凳龙夜巡</a><span class="rank-meta">夜场 · 热度 8.9</span></div></li>
+        <li><div><a href="#featured">秧歌小场《拜新年》</a><span class="rank-meta">舞台 · 热度 8.7</span></div></li>
+        <li><div><a href="#featured">变脸与喷火绝活</a><span class="rank-meta">绝活 · 热度 8.5</span></div></li>
+      </ol>
+    </div>
+    <div class="side-card">
+      <h3>更新流</h3>
+      <ul class="update-feed">
+        <li><span class="dot"></span><div>社火开街巡游 · 新增正月初十场次</div></li>
+        <li><span class="dot"></span><div>服饰走秀 · 婚俗组服饰更新六套</div></li>
+        <li><span class="dot"></span><div>高跷龙灯 · 元宵前夜场确认</div></li>
+        <li><span class="dot"></span><div>板凳龙 · 节数扩至 104 节</div></li>
+        <li><span class="dot"></span><div>秧歌小场 · 唱词本重排上线</div></li>
+        <li><span class="dot"></span><div>喷火绝活 · 调整至节目末尾</div></li>
+      </ul>
+    </div>
+    <div class="side-card">
+      <h3>观演提示</h3>
+      <ul class="update-feed">
+        <li><span class="dot"></span><div>巡游类提前 20 分钟到弯道内侧</div></li>
+        <li><span class="dot"></span><div>舞台类提前 20 分钟取中前区</div></li>
+        <li><span class="dot"></span><div>夜场灯光暗，注意台阶与围栏</div></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="庙会歌舞走秀标志">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#c8912f"/>
+          <path d="M20 7c3.4 0 5.6 2.4 5.6 5.6 0 4.6-5.6 9.4-5.6 9.4s-5.6-4.8-5.6-9.4C14.4 9.4 16.6 7 20 7z" fill="#fdf3e2"/>
+          <circle cx="20" cy="12.4" r="2.1" fill="#b3261e"/>
+          <path d="M12 25c3.2 1.4 5.4 1.4 8 0s4.8-1.4 8 0" fill="none" stroke="#fdf3e2" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">庙会歌舞走秀</span>
+      </div>
+      <p>按场次整理庙会民俗歌舞、巡游走秀与舞台节目，提供节目单、看点、时段与观演动线，帮观众在密集场次里做出取舍。</p>
+      <p>条目信息与场次以现场公告为准。</p>
+    </div>
+    <div>
+      <h4>节目类型</h4>
+      <div class="footer-links">
+        <a href="#featured">社火巡游</a>
+        <a href="#featured">秧歌小场</a>
+        <a href="#featured">龙灯高跷</a>
+        <a href="#featured">民俗服饰走秀</a>
+        <a href="#featured">非遗绝活</a>
+      </div>
+    </div>
+    <div>
+      <h4>观演参考</h4>
+      <div class="footer-links">
+        <a href="#latest">最新场次更新</a>
+        <a href="#guide">观演顺序</a>
+        <a href="#deep">类型差异解析</a>
+        <a href="#faq">常见问题</a>
+        <a href="#timeline">节目时间线</a>
+      </div>
+    </div>
+    <div>
+      <h4>社区</h4>
+      <div class="footer-links">
+        <a href="#comments">观众评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#related">延伸方向</a>
+        <a href="#overview">领域概览</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 庙会歌舞走秀 · 民俗演出条目整理</span>
+    <span>节目名称、场次与热度为示例条目，实际以现场公告为准</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featuredGrid .card'));
+  var empty = document.getElementById('searchEmpty');
+  var grid = document.getElementById('featuredGrid');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (input && input.value ? input.value : '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.hidden = shown !== 0;
+    if(grid) grid.style.display = shown === 0 ? 'none' : '';
+  }
+
+  if(input){
+    input.addEventListener('input', applyFilter);
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ input.value=''; applyFilter(); }
+    });
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeCat = btn.getAttribute('data-filter') || 'all';
+      chips.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  var jump = document.getElementById('jumpFeatured');
+  if(jump){
+    jump.addEventListener('click', function(){
+      var target = document.getElementById('featured');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  }
+  var heroGo = document.getElementById('heroGo');
+  if(heroGo){
+    heroGo.addEventListener('click', function(){
+      var target = document.getElementById('featured');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
